@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+:root {
+  --color-leaf: #14583f;
+  --color-leaf-hover: #0f4631;
+  --color-leaf-soft: #eaf3ee;
+  --color-cream: #fffaef;
+  --color-cream-muted: #f5eedb;
+  --color-surface: #ffffff;
+  --color-mango: #ffbf38;
+  --color-mango-soft: #fff1cc;
+  --color-tomato: #b63824;
+  --color-tomato-soft: #fcece9;
+  --color-ink: #192e25;
+  --color-ink-muted: #3b5247;
+  --color-border: rgba(25, 46, 37, 0.12);
+}
+
+@theme inline {
+  --color-leaf: var(--color-leaf);
+  --color-cream: var(--color-cream);
+  --color-mango: var(--color-mango);
+  --color-tomato: var(--color-tomato);
+  --color-ink: var(--color-ink);
+  --font-heading: var(--font-nunito), ui-rounded, "Segoe UI", system-ui, sans-serif;
+  --font-sans: var(--font-dm-sans), system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+html {
+  background-color: var(--color-cream);
+  color: var(--color-ink);
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-dm-sans), system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 1rem;
+  line-height: 1.65;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-heading {
+  font-family: var(--font-nunito), ui-rounded, "Segoe UI", system-ui, sans-serif;
+  letter-spacing: -0.015em;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-leaf);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
